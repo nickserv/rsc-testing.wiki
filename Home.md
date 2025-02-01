@@ -1,0 +1,1 @@
+For more information on fixing existing projects and my related work: [Workarounds for React Server Components](https://github.com/testing-library/react-testing-library/issues/1209#issuecomment-1569813305)
