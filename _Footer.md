@@ -1,0 +1,1 @@
+Based on my [private React Server Components notes](https://www.notion.so/nickserv/React-Server-Components-403bfa4923874794ae0e4d60c7b47a25?pvs=4)
