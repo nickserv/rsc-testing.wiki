@@ -1,0 +1,3 @@
+- Pages router uses `latest` (`18.2.0`) from `package.json`
+- App router uses `canary` (`18.3.0-canary-`) pins and bundles a specific `canary` version starting with `18.3.0-canary-`
+- React’s version is exposed via `React.version`
